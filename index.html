@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CCRAMOND | Apps</title>
-<meta name="description" content="CCRAMOND builds simple, private apps for everyday life, starting with PantryPal for iPhone and Apple Watch.">
+<meta name="description" content="CCRAMOND makes simple, private apps for everyday life, starting with PantryPal for iPhone and Apple Watch.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -37,40 +37,47 @@
       </div>
 
       <div class="stage" aria-hidden="true">
+        <span class="jar" style="background:var(--tomato);left:7%;top:calc(34% - 54px)"></span>
+        <span class="jar" style="background:var(--honey);left:17%;top:calc(34% - 54px)"></span>
+        <span class="jar" style="background:var(--sage);right:16%;top:calc(70% - 54px)"></span>
+        <span class="jar" style="background:var(--plum);right:6%;top:calc(70% - 54px)"></span>
         <div class="phone">
           <div class="screen">
             <div class="island"></div>
             <div class="bar"><b>Inventory</b></div>
             <div class="seg"><span>All</span><span class="on">Fridge</span><span>Freezer</span><span>Pantry</span></div>
+            <div class="sub">FRIDGE</div>
             <div class="list">
-              <div class="item"><span class="dot" style="background:#e8f1ff"></span><div><strong>Whole milk</strong><small>1 full + ½ open</small></div><span class="badge b-warn">2 days</span></div>
-              <div class="item"><span class="dot" style="background:#fff4d6"></span><div><strong>Large eggs</strong><small>9 left</small></div><span class="badge b-ok">In stock</span></div>
-              <div class="item"><span class="dot" style="background:#ffe3d6"></span><div><strong>Cheddar</strong><small>¼ open</small></div><span class="badge b-low">Low</span></div>
-              <div class="item"><span class="dot" style="background:#dff5e8"></span><div><strong>Baby spinach</strong><small>1 bag</small></div><span class="badge b-warn">Use soon</span></div>
-              <div class="item"><span class="dot" style="background:#f0e6ff"></span><div><strong>Greek yogurt</strong><small>3 full</small></div><span class="badge b-ok">In stock</span></div>
+              <div class="item"><span class="dot" style="background:#e3eefc"></span><div><strong>Whole milk</strong><small>1 full + ½ open</small></div><span class="badge b-warn">2 days</span></div>
+              <div class="item"><span class="dot" style="background:#fff1cf"></span><div><strong>Large eggs</strong><small>9 left</small></div><span class="badge b-ok">In stock</span></div>
+              <div class="item"><span class="dot" style="background:#e4f3da"></span><div><strong>Baby spinach</strong><small>1 bag</small></div><span class="badge b-warn">Use soon</span></div>
             </div>
-            <div class="fab">＋ Scan in</div>
+            <div class="sub">GARAGE FRIDGE</div>
+            <div class="list">
+              <div class="item"><span class="dot" style="background:#ffe2d8"></span><div><strong>Seltzer</strong><small>14 cans</small></div><span class="badge b-ok">In stock</span></div>
+              <div class="item"><span class="dot" style="background:#efe3fb"></span><div><strong>Greek yogurt</strong><small>1 left</small></div><span class="badge b-low">Low</span></div>
+            </div>
+            <div class="fab">Scan in</div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="band" id="apps" style="border-top:1px solid var(--line)">
+  <section class="band alt" id="apps">
     <div class="wrap">
       <h2>Apps</h2>
       <p class="lead" style="margin-top:12px">One app today, more on the way.</p>
       <div class="apps">
-        <a class="app feature" href="pantrypal.html">
+        <a class="app" href="pantrypal.html">
           <img class="appicon" src="images/pantrypal-icon.png" width="72" height="72" alt="PantryPal app icon">
           <h3>PantryPal</h3>
-          <p>Know what's in your fridge, freezer and pantry without opening a door. Scan groceries in, get a heads-up before food expires, and share one inventory with everyone at home.</p>
-          <span class="more">Overview and features →</span>
+          <p>Know what's in your fridge, freezer and pantry without opening a door. Scan groceries in, plan the week's meals, get a heads-up before food expires, and share one inventory with everyone at home.</p>
+          <div class="chips"><span class="chip">iPhone</span><span class="chip">Apple Watch</span><span class="chip">Beta</span></div>
+          <span class="more">Features and what's new →</span>
         </a>
         <div class="app soon">
-          <span class="icon" style="background:var(--pink)">
-            <svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><path d="M20 9v22M9 20h22" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" style="color:var(--pink-ink)"/></svg>
-          </span>
+          <span class="plus" aria-hidden="true">+</span>
           <h3>Next app</h3>
           <p>Something new is in the works. Get in touch if you'd like to hear when it's ready.</p>
         </div>
@@ -82,7 +89,7 @@
     <div class="wrap box">
       <div style="display:grid;gap:14px">
         <h2>Contact</h2>
-        <p class="lead">Questions, feedback, beta access or support for any CCRAMOND app, send an email and you'll hear back soon.</p>
+        <p class="lead">Questions, feedback, beta access or support for any CCRAMOND app: send an email and you'll hear back soon.</p>
         <a class="mail" href="mailto:ccramond@gmail.com">ccramond@gmail.com</a>
       </div>
       <div style="display:grid;gap:10px;justify-items:start">
@@ -99,14 +106,13 @@
 <footer>
   <div class="wrap">
     <span>© <span id="yr">2026</span> CCRAMOND</span>
-    <span><a href="pantrypal.html">PantryPal</a> · <a href="mailto:ccramond@gmail.com">ccramond@gmail.com</a></span>
+    <span><a href="pantrypal.html">PantryPal</a> · <a href="privacy.html">Privacy</a> · <a href="mailto:ccramond@gmail.com">ccramond@gmail.com</a></span>
   </div>
 </footer>
 
 <script>
 {
-  const yr = document.getElementById('yr');
-  yr.textContent = new Date().getFullYear();
+  document.getElementById('yr').textContent = new Date().getFullYear();
   const btn = document.getElementById('copy'), note = document.getElementById('copied');
   btn.addEventListener('click', async () => {
     try { await navigator.clipboard.writeText('ccramond@gmail.com'); note.textContent = 'Copied to clipboard.'; }
