@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PantryPal | CCRAMOND</title>
-<meta name="description" content="PantryPal keeps one shared inventory of your fridge, freezer and pantry, plans your meals, tracks waste and spending, and turns what's missing into a shopping list sorted by aisle.">
+<meta name="description" content="PantryPal keeps one shared inventory of your fridge, freezer and pantry, plans your meals, suggests recipes from what you have, and turns what's missing into a shopping list sorted by aisle.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -30,43 +30,25 @@
   <section class="band hero">
     <div class="wrap">
       <div class="copy">
-        <span class="tag">iPhone and Apple Watch · Now in beta</span>
+        <span class="tag">iPhone, iPad and Apple Watch · Now in beta</span>
         <div class="title-row">
           <img class="appicon big" src="images/pantrypal-icon.png" width="96" height="96" alt="PantryPal app icon">
           <h1>PantryPal</h1>
         </div>
-        <p class="lead">Know what's in your fridge, freezer and pantry without opening a door. PantryPal keeps one shared inventory for your household, plans the week's meals around what you have, warns you before food goes bad, and turns what's missing into a shopping list sorted by aisle.</p>
+        <p class="lead">Know what's in your fridge, freezer and pantry without opening a door. PantryPal keeps one shared inventory for your household, shows what to use today, plans the week's meals around what you have, and turns what's missing into a shopping list sorted by aisle.</p>
         <div class="row">
           <a class="btn primary" href="#new">See what's new</a>
           <a class="btn ghost" href="mailto:ccramond@gmail.com?subject=PantryPal%20beta">Join the beta</a>
         </div>
       </div>
 
-      <div class="stage" aria-hidden="true">
-        <span class="jar" style="background:var(--tomato);left:7%;top:calc(34% - 54px)"></span>
-        <span class="jar" style="background:var(--sky);left:17%;top:calc(34% - 54px)"></span>
-        <span class="jar" style="background:var(--honey);right:16%;top:calc(70% - 54px)"></span>
-        <span class="jar" style="background:var(--sage);right:6%;top:calc(70% - 54px)"></span>
-        <div class="phone">
-          <div class="screen">
-            <div class="island"></div>
-            <div class="bar"><b>Meal Plan</b></div>
-            <div class="seg"><span>‹</span><span class="on">This week</span><span>›</span></div>
-            <div class="sub">TODAY</div>
-            <div class="list">
-              <div class="item"><span class="dot" style="background:#ffe2d8"></span><div><strong>Chicken stir-fry</strong><small>Dinner · uses spinach</small></div><span class="badge b-ok">Cooked</span></div>
-            </div>
-            <div class="sub">TOMORROW</div>
-            <div class="list">
-              <div class="item"><span class="dot" style="background:#fff1cf"></span><div><strong>Veggie omelet</strong><small>Breakfast · 2 servings</small></div><span class="badge b-ok">Have all</span></div>
-              <div class="item"><span class="dot" style="background:#e3eefc"></span><div><strong>Salmon &amp; rice</strong><small>Dinner · 4 servings</small></div><span class="badge b-low">Buy 2</span></div>
-            </div>
-            <div class="sub">FRIDAY</div>
-            <div class="list">
-              <div class="item"><span class="dot" style="background:#e4f3da"></span><div><strong>Lentil soup</strong><small>Dinner · uses carrots</small></div><span class="badge b-warn">Use soon</span></div>
-            </div>
-            <div class="fab">Shop for upcoming meals</div>
-          </div>
+      <div class="stage">
+        <span class="jar" aria-hidden="true" style="background:var(--tomato);left:7%;top:calc(34% - 54px)"></span>
+        <span class="jar" aria-hidden="true" style="background:var(--sky);left:17%;top:calc(34% - 54px)"></span>
+        <span class="jar" aria-hidden="true" style="background:var(--honey);right:16%;top:calc(70% - 54px)"></span>
+        <span class="jar" aria-hidden="true" style="background:var(--sage);right:6%;top:calc(70% - 54px)"></span>
+        <div class="device">
+          <img src="images/app/today.jpg" width="603" height="1311" alt="PantryPal's Today tab: counts for items in stock, use this week and on lists, quick buttons for Check In, Use Up, Receipt and Add Item, today's meals and food to use soon">
         </div>
       </div>
     </div>
@@ -77,76 +59,95 @@
     <div class="wrap">
       <p class="kicker">Latest beta</p>
       <h2 style="margin-top:6px">What's new in PantryPal</h2>
-      <p class="lead" style="margin-top:12px">The latest beta goes well beyond keeping count. It now helps you plan, shop, cook and waste less.</p>
+      <p class="lead" style="margin-top:12px">The latest beta adds a home screen for your day, recipe ideas built from your own pantry, and easier ways to keep track of food stored in more than one place.</p>
       <div class="new-grid">
-        <article class="new" style="--c:var(--tomato)"><h3>Meal planner</h3><p>Plan breakfast, lunch, dinner and snacks for the week. Recipes that use food expiring soon are suggested first.</p></article>
-        <article class="new" style="--c:var(--honey)"><h3>"Cooked it"</h3><p>Mark a meal as cooked and its ingredients come out of your inventory. The finished dish is saved with its own use-by date.</p></article>
-        <article class="new" style="--c:var(--sage)"><h3>Waste tracking</h3><p>Toss food with a reason, like expired, went bad early or leftovers not eaten, and see what it cost you.</p></article>
-        <article class="new" style="--c:var(--plum)"><h3>Prices and spending</h3><p>Prices from your receipts build a price history for each item, plus spending by store, by category and by week.</p></article>
-        <article class="new" style="--c:var(--sky)"><h3>Insights</h3><p>Most used items, what's about to run out, what's sitting unused, who in the household does what, and your busiest days.</p></article>
-        <article class="new" style="--c:var(--tomato)"><h3>Lists sorted by aisle</h3><p>Shopping lists group items by aisle. Save the aisle order of each store you shop at and walk it once.</p></article>
-        <article class="new" style="--c:var(--honey)"><h3>Auto-add when low</h3><p>Staples, or anything below its low-stock level, go on your shopping list by themselves when they run low.</p></article>
-        <article class="new" style="--c:var(--sage)"><h3>Your own storage spots</h3><p>Add places like Garage Freezer or Spice Drawer. Each one shows as its own section in your inventory.</p></article>
-        <article class="new" style="--c:var(--plum)"><h3>Import recipes from websites</h3><p>Paste a link from most recipe sites and the ingredients, steps, times and servings come in ready to use.</p></article>
-        <article class="new" style="--c:var(--sky)"><h3>Smarter scanning</h3><p>On iPhones with Apple Intelligence, receipts, bottle labels and photos are read more accurately, on the device.</p></article>
-        <article class="new" style="--c:var(--tomato)"><h3>Export and backup</h3><p>Spreadsheets of your inventory, lists, recipes and activity, plus a full backup you can restore at any time.</p></article>
+        <article class="new" style="--c:var(--tomato)"><h3>Today tab</h3><p>Your day at a glance: today's meals, food to use soon, what's running low and your shopping list, plus one-tap Check In, Use Up and Receipt buttons.</p></article>
+        <article class="new" style="--c:var(--plum)"><h3>Recipe Ideas</h3><p>Apple Intelligence suggests dishes from what you have. Choose nothing to buy, a few things or a short trip, and it writes the full recipe.</p></article>
+        <article class="new" style="--c:var(--sage)"><h3>Diet options</h3><p>Pick DASH, Mediterranean, vegetarian, keto, gluten-free and other eating styles, and every idea follows it.</p></article>
+        <article class="new" style="--c:var(--sky)"><h3>Thaw reminders</h3><p>When a recipe needs something from the freezer, PantryPal says so, with how long it takes to thaw and when to start.</p></article>
+        <article class="new" style="--c:var(--honey)"><h3>One item, several places</h3><p>Keep a pound of ground beef in the fridge and two in the garage freezer. Each place has its own count and date, and low-stock alerts add them up.</p></article>
+        <article class="new" style="--c:var(--tomato)"><h3>Quick moves</h3><p>Tap an item's location to move all of it, one of it, or just some, without opening the editor.</p></article>
+        <article class="new" style="--c:var(--plum)"><h3>Shopping mode</h3><p>Bigger rows, a progress bar ("4 of 11 in the cart") and a screen that stays on while you shop.</p></article>
+        <article class="new" style="--c:var(--sage)"><h3>Week and month plans</h3><p>See the meal plan by week or by month, and search planned meals, lists and recipes the same way.</p></article>
+        <article class="new" style="--c:var(--sky)"><h3>Richer item rows</h3><p>Category icons, colored expiration pills and stock bars make the inventory easy to scan.</p></article>
+        <article class="new" style="--c:var(--honey)"><h3>Polish everywhere</h3><p>A simpler Scan screen with a framing guide, haptics, VoiceOver labels and an iPad sidebar.</p></article>
       </div>
     </div>
   </section>
 
-  <!-- Spotlights -->
+  <!-- Spotlights with real screenshots -->
   <section class="band">
     <div class="wrap">
       <div class="spot">
         <div class="copy">
-          <p class="kicker">Plan and cook</p>
-          <h2>A week of meals, built from what you already have</h2>
-          <p class="lead">Pick a recipe or type a meal for any day. PantryPal shows what you have and what you still need.</p>
+          <p class="kicker">Today</p>
+          <h2>Open the app, see what matters today</h2>
+          <p class="lead">The Today tab gathers everything you'd otherwise check across four screens.</p>
           <ul>
-            <li><strong>Shop for upcoming meals</strong> adds everything you're missing for the week to a list in one step.</li>
-            <li><strong>Cooked it</strong> takes the ingredients out of inventory, using open containers first.</li>
-            <li>The leftovers are added as a prepared meal with a use-by date.</li>
+            <li>Counts for what's in stock, what to use this week and what's on your lists.</li>
+            <li>Today's meals from your plan. Swipe one to mark it cooked.</li>
+            <li>Food to use in the next three days, and a recipe that uses it up.</li>
+            <li>What's running low, with a cart button to add it to your list.</li>
           </ul>
         </div>
-        <div class="visual" aria-hidden="true">
-          <div class="mock">
-            <div class="head"><span>Cooked Chicken Stir-Fry</span><span class="badge b-ok">Done</span></div>
-            <div class="aisle">USE UP FROM INVENTORY</div>
-            <div class="item"><span class="check done"></span><div><strong>Chicken thighs</strong><small>Use 1 of 2 packs</small></div></div>
-            <div class="item"><span class="check done"></span><div><strong>Baby spinach</strong><small>Use ½ bag</small></div></div>
-            <div class="item"><span class="check done"></span><div><strong>Soy sauce</strong><small>Use ¼ bottle</small></div></div>
-            <div class="aisle">NOT IN INVENTORY</div>
-            <div class="item"><span class="check"></span><div><strong>Fresh ginger</strong><small>Add to Groceries</small></div></div>
+        <div class="visual">
+          <div class="device sm"><img src="images/app/today-use-it-up.jpg" width="603" height="1311" loading="lazy" alt="Today tab scrolled to Use Soon, Use It Up with Overnight Oats, a Recipe Ideas button and Running Low"></div>
+        </div>
+      </div>
+
+      <div class="spot flip">
+        <div class="copy">
+          <p class="kicker">Recipe Ideas</p>
+          <h2>Dinner ideas from what's already in your kitchen</h2>
+          <p class="lead">Apple Intelligence reads your inventory on your iPhone and suggests dishes, starting with food that expires soon.</p>
+          <ul>
+            <li>Choose the meal, servings and a diet, like Mediterranean or DASH.</li>
+            <li>Decide how much shopping you'll do: nothing, a few things or a short trip.</li>
+            <li>Each idea shows what it uses, what to buy and anything to thaw first.</li>
+            <li>Tap one and the full recipe is written for you to check and save.</li>
+          </ul>
+          <p style="font-size:14px;color:var(--soft)">Needs an iPhone that supports Apple Intelligence. Nothing leaves your device.</p>
+        </div>
+        <div class="visual">
+          <div class="device sm"><img src="images/app/recipe-ideas.jpg" width="603" height="1311" loading="lazy" alt="Recipe Ideas showing Mediterranean Chicken and Vegetable Bowl, Beef and Bean Chili and Spaghetti with Tomato and Basil Sauce, with thaw-first notes"></div>
+        </div>
+      </div>
+
+      <div class="spot">
+        <div class="copy">
+          <p class="kicker">Plan and cook</p>
+          <h2>A week of meals, built from what you have</h2>
+          <p class="lead">Plan breakfast, lunch, dinner and snacks by week or by month.</p>
+          <ul>
+            <li><strong>Shop for Upcoming Meals</strong> adds everything missing for the next seven days to a list.</li>
+            <li>Recipes show what you have, where it is, and what to buy.</li>
+            <li><strong>Cooked It</strong> takes the ingredients out of inventory, open containers first.</li>
+          </ul>
+        </div>
+        <div class="visual">
+          <div class="pair">
+            <div class="device sm"><img src="images/app/meal-plan.jpg" width="603" height="1311" loading="lazy" alt="Meal Plan week view with Shop for Upcoming Meals, a cooked lentil soup on Sunday and overnight oats ready for Monday"></div>
+            <div class="device sm"><img src="images/app/recipe-ingredients.jpg" width="603" height="1311" loading="lazy" alt="Sheet-Pan Salmon and Rice recipe: 4 of 5 ingredients on hand with their locations, 1 lemon to buy, and household ratings"></div>
           </div>
         </div>
       </div>
 
       <div class="spot flip">
         <div class="copy">
-          <p class="kicker">Waste less, spend less</p>
-          <h2>See where the food and money go</h2>
-          <p class="lead">Every check-in, use and toss feeds Insights, so the numbers get more useful the longer you use PantryPal.</p>
+          <p class="kicker">Every place you keep food</p>
+          <h2>The fridge, the garage freezer and the spice drawer</h2>
+          <p class="lead">Add your own storage spots, and keep the same item in several of them.</p>
           <ul>
-            <li>Choose 30 days, 90 days, a year or all time.</li>
-            <li>Waste shows what was thrown out, why, and roughly what it cost.</li>
-            <li>Spending is broken down by store and category, and it lists your biggest spends.</li>
-            <li>Each item keeps its last price, the store, the range you've paid and what's on hand is worth.</li>
+            <li>An <strong>Also In</strong> section shows the other places and a total.</li>
+            <li>Tap the location to move all, one or some of an item.</li>
+            <li>Freezing and thawing reset the use-by estimate for that place.</li>
           </ul>
         </div>
-        <div class="visual" aria-hidden="true">
-          <div class="tiles">
-            <div class="tile"><b>$412</b><span>Spent · about $96 a week</span></div>
-            <div class="tile"><b>6%</b><span>Wasted · down from 11%</span></div>
-            <div class="tile"><b>58</b><span>Items in stock</span></div>
-            <div class="tile"><b>3</b><span>Likely to run out soon</span></div>
+        <div class="visual">
+          <div class="pair">
+            <div class="device sm"><img src="images/app/item-also-in.jpg" width="603" height="1311" loading="lazy" alt="Ground Beef item page showing 1 in the fridge, Also In Garage Freezer 2, Total Everywhere 3"></div>
+            <div class="device sm"><img src="images/app/item-location-menu.jpg" width="603" height="1311" loading="lazy" alt="The location menu on an item listing Fridge, Main Freezer, Garage Freezer, Main Pantry, Spice Drawer and Cellar"></div>
           </div>
-          <div class="bars">
-            <strong>Spending by store</strong>
-            <div class="bar-row"><span>Giant</span><i style="--c:var(--tomato);width:100%"></i><em>$214</em></div>
-            <div class="bar-row"><span>Costco</span><i style="--c:var(--honey);width:62%"></i><em>$133</em></div>
-            <div class="bar-row"><span>Farmers market</span><i style="--c:var(--sage);width:30%"></i><em>$65</em></div>
-          </div>
-          <small style="color:var(--soft)">Sample numbers for illustration.</small>
         </div>
       </div>
 
@@ -154,33 +155,62 @@
         <div class="copy">
           <p class="kicker">Shop smarter</p>
           <h2>Lists in the order you walk the store</h2>
-          <p class="lead">Items are grouped by aisle, from produce at the door to frozen at the end.</p>
+          <p class="lead">Items are grouped by aisle, and shopping mode makes them easy to tick off.</p>
           <ul>
-            <li>Save each store's aisle order and remove aisles a store doesn't have.</li>
-            <li>Move an item to a different aisle once and PantryPal remembers it for that store.</li>
-            <li>Stores are shared with everyone in your household.</li>
+            <li>Save each store's aisle order and remove aisles it doesn't have.</li>
+            <li>Staples and low-stock items are added to the list by themselves.</li>
             <li>Check items off, then check the whole cart into inventory in one step.</li>
           </ul>
         </div>
-        <div class="visual" aria-hidden="true">
-          <div class="mock">
-            <div class="head"><span>Groceries · Giant</span><span style="font-size:13px;color:#7a6756">5 items</span></div>
-            <div class="aisle">PRODUCE</div>
-            <div class="item"><span class="check done"></span><div><strong>Bananas</strong></div></div>
-            <div class="item"><span class="check"></span><div><strong>Fresh ginger</strong><small>For Chicken stir-fry</small></div></div>
-            <div class="aisle">DAIRY &amp; EGGS</div>
-            <div class="item"><span class="check"></span><div><strong>Whole milk</strong><small>Added when low</small></div></div>
-            <div class="item"><span class="check"></span><div><strong>Greek yogurt</strong></div></div>
-            <div class="aisle">FROZEN FOODS</div>
-            <div class="item"><span class="check"></span><div><strong>Frozen peas</strong></div></div>
-          </div>
+        <div class="visual">
+          <div class="device sm"><img src="images/app/shopping-mode.jpg" width="603" height="1311" loading="lazy" alt="Groceries list in shopping mode: 4 of 11 in the cart, screen stays on, items grouped under Produce, Dairy and Eggs, and Breakfast and Cereal"></div>
+        </div>
+      </div>
+
+      <div class="spot flip">
+        <div class="copy">
+          <p class="kicker">Insights</p>
+          <h2>See where the food and money go</h2>
+          <p class="lead">Every check-in, use and toss feeds Insights, so it gets more useful the longer you use PantryPal.</p>
+          <ul>
+            <li>Times used, what's low, what expired and what was tossed.</li>
+            <li>Spending by store and category, and what's on hand is worth.</li>
+            <li>Most used items, who's doing what and your busiest days.</li>
+          </ul>
+        </div>
+        <div class="visual">
+          <div class="device sm"><img src="images/app/insights.jpg" width="603" height="1311" loading="lazy" alt="Insights overview for 30 days: 39 items in stock, 131 times used, 94 units checked in, 3 tossed, $423 spent, $269 on hand, and an activity chart"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="band alt" id="screens">
+    <div class="wrap">
+      <h2>A closer look</h2>
+      <p class="lead" style="margin-top:12px">Real screens from the current beta, filled with a sample household.</p>
+      <div class="gallery-wrap">
+        <div class="gallery" id="gallery" tabindex="0" aria-label="PantryPal screenshots">
+          <figure><div class="device sm"><img src="images/app/today.jpg" width="603" height="1311" loading="lazy" alt="Today tab"></div><figcaption>Today<span>Your day at a glance</span></figcaption></figure>
+          <figure><div class="device sm"><img src="images/app/inventory.jpg" width="603" height="1311" loading="lazy" alt="Inventory list grouped by Fridge with expiration pills and health grades"></div><figcaption>Inventory<span>Use-by pills and stock bars</span></figcaption></figure>
+          <figure><div class="device sm"><img src="images/app/recipes.jpg" width="603" height="1311" loading="lazy" alt="Recipes list with times, servings, ratings and how many items to buy"></div><figcaption>Recipes<span>What you have, what to buy</span></figcaption></figure>
+          <figure><div class="device sm"><img src="images/app/recipe-ideas.jpg" width="603" height="1311" loading="lazy" alt="Recipe Ideas"></div><figcaption>Recipe Ideas<span>From your own pantry</span></figcaption></figure>
+          <figure><div class="device sm"><img src="images/app/meal-plan.jpg" width="603" height="1311" loading="lazy" alt="Meal Plan"></div><figcaption>Meal Plan<span>By week or by month</span></figcaption></figure>
+          <figure><div class="device sm"><img src="images/app/shopping-mode.jpg" width="603" height="1311" loading="lazy" alt="Shopping mode"></div><figcaption>Shopping mode<span>Sorted by aisle</span></figcaption></figure>
+          <figure><div class="device sm"><img src="images/app/item-also-in.jpg" width="603" height="1311" loading="lazy" alt="Item page with Also In"></div><figcaption>Item page<span>One item, several places</span></figcaption></figure>
+          <figure><div class="device sm"><img src="images/app/insights.jpg" width="603" height="1311" loading="lazy" alt="Insights"></div><figcaption>Insights<span>Use, waste and spending</span></figcaption></figure>
+        </div>
+        <div class="gallery-nav">
+          <button type="button" id="prev" aria-label="Previous screenshots">‹</button>
+          <button type="button" id="next" aria-label="Next screenshots">›</button>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Everything -->
-  <section class="band alt" id="features">
+  <section class="band" id="features">
     <div class="wrap">
       <h2>Everything PantryPal does</h2>
       <div class="features">
@@ -188,23 +218,22 @@
           <span class="ico" style="--c:var(--tomato)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 7V5h3M17 5h3v2M20 17v2h-3M7 19H4v-2M8 9v6M11 9v6M14 9v6M17 9v6"/></svg></span>
           <h3>Scan everything in</h3>
           <ul>
-            <li>Barcode scanning for groceries from around the world, with product details filled in</li>
-            <li>Take a photo when there's no barcode, like produce or leftovers</li>
-            <li>Scan a store receipt to add a whole shopping trip, prices included</li>
-            <li>Scan recipes from cookbooks, or import them from recipe websites</li>
-            <li>Multipacks count as single items: a 12-pack is 12 cans</li>
-            <li>Ready-made items for the meat counter, produce, herbs, spices and takeout</li>
+            <li>Barcodes from around the world, with product details filled in</li>
+            <li>A photo when there's no barcode, like produce or leftovers</li>
+            <li>Store receipts, to add a whole shopping trip with prices</li>
+            <li>Recipes from cookbooks, or imported from recipe websites</li>
+            <li>Ready-made items for the meat counter, produce, herbs and takeout</li>
           </ul>
         </article>
         <article class="feat">
           <span class="ico" style="--c:var(--honey)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M5 10h14M9 6.5h1M9 13v3"/></svg></span>
           <h3>Never lose track</h3>
           <ul>
-            <li>Full and partly used amounts ("2 full, ½ open")</li>
-            <li>Fridge, freezer, pantry and a wine &amp; spirits cellar</li>
-            <li>Your own storage spots, like Garage Freezer or Spice Drawer</li>
+            <li>Full and partly used amounts ("1 full + ½ open")</li>
+            <li>Fridge, freezer, pantry, cellar and your own storage spots</li>
+            <li>The same item in several places, with a combined total</li>
             <li>Sort and group by category, expiration, age or low stock</li>
-            <li>Health grades, plus flags like Staple and Favorite, or flags you make yourself</li>
+            <li>Health grades, plus flags like Staple and Favorite</li>
           </ul>
         </article>
         <article class="feat">
@@ -212,8 +241,8 @@
           <h3>Use it before you lose it</h3>
           <ul>
             <li>Use-by dates estimated from food-safety guidelines, adjusted for where it's stored and when it was opened</li>
-            <li>Reminders a few days ahead, plus a weekly look at what's expiring</li>
-            <li>A "use soon" view, and meal ideas that use those items first</li>
+            <li>Reminders a few days ahead, and a Use Soon list on the Today tab</li>
+            <li>Recipe suggestions that use those items first</li>
             <li>Waste tracking with reasons and an estimated cost</li>
           </ul>
         </article>
@@ -221,10 +250,10 @@
           <span class="ico" style="--c:var(--plum)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M7 14h3M7 17h6"/></svg></span>
           <h3>Plan and cook</h3>
           <ul>
-            <li>A weekly meal planner for breakfast, lunch, dinner and snacks</li>
-            <li>Recipes show what you have and what you need to buy</li>
-            <li>"Cooked it" uses up ingredients and saves the leftovers</li>
-            <li>Templates for meals you make often, like soups and casseroles</li>
+            <li>Meal plan by week or by month</li>
+            <li>Recipe Ideas from Apple Intelligence, with diet options and thaw reminders</li>
+            <li>"Cooked It" uses up ingredients and saves the leftovers</li>
+            <li>Templates for meals you make often</li>
           </ul>
         </article>
         <article class="feat">
@@ -232,8 +261,8 @@
           <h3>Shop smarter</h3>
           <ul>
             <li>Lists sorted by aisle, with saved layouts for each store</li>
-            <li>Staples and low-stock items added to your list by themselves</li>
-            <li>Check your whole cart into inventory in one step</li>
+            <li>Shopping mode with a progress bar, and the screen stays on</li>
+            <li>Staples and low-stock items added by themselves</li>
             <li>Price history for every item and spending by store</li>
           </ul>
         </article>
@@ -241,8 +270,8 @@
           <span class="ico" style="--c:var(--tomato)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2.5 20c.8-4 3-6 5.5-6s4.7 2 5.5 6M13.5 16c.8-2 2-3 3.5-3 2 0 3.6 1.7 4.2 5"/></svg></span>
           <h3>Made for households</h3>
           <ul>
-            <li>Share your inventory, lists, recipes and meal plan through iCloud</li>
-            <li>Rate items and recipes 1–5 in quarter steps, and see the household average</li>
+            <li>Share inventory, lists, recipes and the meal plan through iCloud</li>
+            <li>Rate items and recipes, and see the household average</li>
             <li>An activity log shows who checked what in or out</li>
             <li>Insights show who's doing what and your busiest days</li>
           </ul>
@@ -251,19 +280,19 @@
           <span class="ico" style="--c:var(--honey)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M13 2 5 13h6l-1 9 8-12h-6z"/></svg></span>
           <h3>Quick actions everywhere</h3>
           <ul>
-            <li>Siri: "Use milk in PantryPal", "Do I have eggs in PantryPal?" or "Add eggs to my PantryPal list"</li>
+            <li>Siri: "Use milk in PantryPal" or "Do I have eggs in PantryPal?"</li>
             <li>Home Screen widgets and Control Center buttons to scan in or out</li>
-            <li>Print QR labels for things you grab often, like coffee pods, and scan one to use it</li>
-            <li>Apple Watch: check off your list, use an item with a tap, and see what's expiring</li>
+            <li>Printable QR labels for things you grab often</li>
+            <li>Apple Watch: check off your list, use an item and see what's expiring</li>
           </ul>
         </article>
         <article class="feat">
           <span class="ico" style="--c:var(--sage)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 17v3h16v-3"/></svg></span>
           <h3>Your data, your way</h3>
           <ul>
-            <li>Export your inventory, lists, recipes and activity as spreadsheets</li>
+            <li>Export inventory, lists, recipes and activity as spreadsheets</li>
             <li>Back up everything to one file and restore it any time</li>
-            <li>Restoring only adds what's missing and never deletes anything</li>
+            <li>Works on iPad too, with a sidebar</li>
           </ul>
         </article>
       </div>
@@ -271,18 +300,18 @@
   </section>
 
   <!-- Details + privacy -->
-  <section class="band">
+  <section class="band alt">
     <div class="wrap split">
       <div class="copy">
         <h2>Private by design</h2>
-        <p class="lead">Your data stays on your devices and in your own iCloud account. Photos, receipts, labels and recipes are read on your iPhone. No account to create, no ads, no tracking.</p>
+        <p class="lead">Your data stays on your devices and in your own iCloud account. Photos, receipts, labels and recipe ideas are handled on your iPhone. No account to create, no ads, no tracking.</p>
         <p><a href="privacy.html" style="font-weight:700">Read the privacy policy →</a></p>
       </div>
       <dl class="facts" style="margin-top:0">
-        <div><dt>Works on</dt><dd>iPhone (iOS 17 or later) and Apple Watch</dd></div>
+        <div><dt>Works on</dt><dd>iPhone, iPad and Apple Watch</dd></div>
         <div><dt>Availability</dt><dd>Beta now, App Store soon</dd></div>
         <div><dt>Price</dt><dd>Free during the beta</dd></div>
-        <div><dt>Apple Intelligence</dt><dd>Optional. Needs a supported iPhone with iOS 26</dd></div>
+        <div><dt>Apple Intelligence</dt><dd>Optional, on supported iPhones</dd></div>
       </dl>
     </div>
   </section>
@@ -310,7 +339,17 @@
 </footer>
 
 <script>
-{ document.getElementById('yr').textContent = new Date().getFullYear(); }
+{
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const g = document.getElementById('gallery');
+  const step = () => (g.querySelector('figure')?.offsetWidth || 230) + 22;
+  document.getElementById('prev').addEventListener('click', () => g.scrollBy({ left: -step() * 2, behavior: 'smooth' }));
+  document.getElementById('next').addEventListener('click', () => g.scrollBy({ left: step() * 2, behavior: 'smooth' }));
+  g.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') { e.preventDefault(); g.scrollBy({ left: step(), behavior: 'smooth' }); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); g.scrollBy({ left: -step(), behavior: 'smooth' }); }
+  });
+}
 </script>
 </body>
 </html>
