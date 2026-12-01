@@ -1,0 +1,37 @@
+/*
+HubList-only additions. Loaded after style.css on HubList pages so nothing
+on the PantryPal pages changes. Same shelf idea, but the shelves hold
+smart-home gadgets (a hub, a plug, a bulb, a sensor) instead of jars.
+*/
+
+/* gadgets on the hero shelves */
+.gadget{position:absolute;z-index:0;width:46px;height:46px;border-radius:12px;background:#fff8ee;box-shadow:0 4px 0 rgba(0,0,0,.08)}
+.gadget::after{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--c,var(--sage));right:7px;top:7px;box-shadow:0 0 0 3px color-mix(in srgb,var(--c,var(--sage)) 30%,transparent)}
+.gadget.round{border-radius:50%}
+.gadget.tall{height:62px;width:36px;border-radius:10px}
+
+/* HTML-drawn screens: a few extras on top of the .phone/.screen/.list kit */
+.screen .score{margin:0 12px 10px;background:#fff;border-radius:12px;padding:10px 12px;display:flex;align-items:center;gap:12px}
+.ring{width:46px;height:46px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:800;font-size:15px;
+  background:radial-gradient(closest-side,#fff 76%,transparent 78% 100%),conic-gradient(var(--sage) var(--p,90%),#e8e0d5 0)}
+.score small{display:block;color:#7a6756;font-size:12px}
+.score strong{font-size:14px}
+.srcs{display:flex;gap:5px;flex-wrap:wrap;margin:0 12px 10px}
+.srcs span{font-size:10.5px;font-weight:700;padding:3px 7px;border-radius:999px;background:#fff;color:#4a3a2c}
+.srcs span.stale{background:#fff0c4;color:#6b4e00}
+.b-info{background:#dcebfb;color:#174f86}
+.b-plum{background:#ece1f8;color:#5b2f8f}
+.code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:15px;letter-spacing:.04em}
+.mock .row-kv{display:flex;justify-content:space-between;gap:10px;padding:9px 14px;border-bottom:1px solid #f0ebe4;font-size:14px}
+.mock .row-kv:last-child{border:0}
+.mock .row-kv span{color:#7a6756}
+.mock .row-kv b{text-align:right}
+.tree{padding:4px 14px 12px;font-size:14px;display:grid;gap:6px}
+.tree div{display:flex;align-items:center;gap:8px}
+.tree .l1{padding-left:22px}.tree .l2{padding-left:44px}
+.tree i{width:18px;height:18px;border-radius:5px;flex:none;background:var(--c)}
+.tree small{color:#7a6756;margin-left:auto;font-size:12px}
+.tree .off{opacity:.5}
+
+/* gallery holds drawn phones instead of screenshots */
+.gallery .phone{width:100%;animation:none;box-shadow:0 18px 36px rgba(70,35,10,.22),inset 0 0 0 2px #333}

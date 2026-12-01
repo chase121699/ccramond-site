@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HubList | CCRAMOND</title>
+<meta name="description" content="HubList keeps one inventory of every smart device in your home. It finds them through HomeKit, Matter, your network and your hubs, tracks their health, and keeps setup codes, warranties and logins in one private place.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="hublist.css">
+<link rel="icon" type="image/svg+xml" href="images/hublist-icon.svg">
+<link rel="apple-touch-icon" href="images/hublist-touch-icon.png">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html"><i aria-hidden="true"></i>CCRAMOND</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="pantrypal.html">PantryPal</a>
+      <a href="hublist.html" aria-current="page">HubList</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="band hero">
+    <div class="wrap">
+      <div class="copy">
+        <span class="tag">iPhone, iPad and Apple Watch · Beta coming soon</span>
+        <div class="title-row">
+          <img class="appicon big" src="images/hublist-icon.svg" width="96" height="96" alt="HubList app icon">
+          <h1>HubList</h1>
+        </div>
+        <p class="lead">Every smart device in your home, in one list. HubList finds your devices through Apple Home, Matter, your network and your hubs, merges them into one record each, warns you when something goes offline or runs low, and keeps setup codes, warranties and logins where you can find them.</p>
+        <div class="row">
+          <a class="btn primary" href="#highlights">See what it does</a>
+          <a class="btn ghost" href="mailto:ccramond@gmail.com?subject=HubList%20beta">Join the beta</a>
+        </div>
+      </div>
+
+      <div class="stage">
+        <span class="gadget" aria-hidden="true" style="--c:var(--sage);left:7%;top:calc(34% - 46px)"></span>
+        <span class="gadget round" aria-hidden="true" style="--c:var(--honey);left:18%;top:calc(34% - 46px)"></span>
+        <span class="gadget tall" aria-hidden="true" style="--c:var(--sky);right:17%;top:calc(70% - 62px)"></span>
+        <span class="gadget" aria-hidden="true" style="--c:var(--tomato);right:6%;top:calc(70% - 46px)"></span>
+        <div class="phone" role="img" aria-label="HubList's Status tab: a health score of 92 for 87 devices, scan sources, and a Needs Attention list with an offline plug, a lock at 12% battery and a sensor with an update">
+          <div class="screen">
+            <div class="island"></div>
+            <div class="bar"><b>Status</b></div>
+            <div class="score">
+              <span class="ring" style="--p:92%">92</span>
+              <div><strong>Healthy</strong><small>87 devices · Scanned 5 min ago</small></div>
+            </div>
+            <div class="srcs"><span>HomeKit</span><span>Network</span><span>Home Assistant</span><span class="stale">SmartThings 4d</span></div>
+            <p class="sub">NEEDS ATTENTION</p>
+            <div class="list">
+              <div class="item"><span class="dot" style="background:var(--tomato)"></span><div><strong>Garage Plug</strong><small>Garage</small></div><span class="badge b-warn">Offline 2 hr</span></div>
+              <div class="item"><span class="dot" style="background:var(--honey)"></span><div><strong>Front Door Lock</strong><small>Entry</small></div><span class="badge b-low">12% battery</span></div>
+              <div class="item"><span class="dot" style="background:var(--sky)"></span><div><strong>Hall Motion</strong><small>Upstairs Hall</small></div><span class="badge b-info">Update</span></div>
+              <div class="item"><span class="dot" style="background:var(--plum)"></span><div><strong>Unknown</strong><small>Private MAC</small></div><span class="badge b-plum">Who is this?</span></div>
+            </div>
+            <div class="fab">Scan now</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section class="band alt" id="highlights">
+    <div class="wrap">
+      <p class="kicker">Coming to the beta</p>
+      <h2 style="margin-top:6px">What HubList does</h2>
+      <p class="lead" style="margin-top:12px">Smart homes grow one plug at a time until nobody remembers what's where. HubList builds the list for you, then keeps it up to date.</p>
+      <div class="new-grid">
+        <article class="new" style="--c:var(--sky)"><h3>Finds everything</h3><p>Reads Apple Home and Matter, browses your network for AirPlay, Cast, Sonos, Hue, Shelly, ESPHome and more, and scans setup-code labels.</p></article>
+        <article class="new" style="--c:var(--sage)"><h3>Talks to your hubs</h3><p>Brings in every device from Home Assistant, SmartThings and Hubitat, including Zigbee and Z-Wave, plus TP-Link Deco mesh clients.</p></article>
+        <article class="new" style="--c:var(--honey)"><h3>One record per device</h3><p>The same plug seen by four sources becomes one device, matched by MAC, serial, Zigbee address or Matter node.</p></article>
+        <article class="new" style="--c:var(--tomato)"><h3>Status at a glance</h3><p>A health score and a Needs Attention list: what's offline, low on battery, missing or waiting for an update.</p></article>
+        <article class="new" style="--c:var(--plum)"><h3>Who is this?</h3><p>New and unidentified devices on your network wait for you to name, flag or ignore them.</p></article>
+        <article class="new" style="--c:var(--sky)"><h3>Setup codes, kept safe</h3><p>Save HomeKit and Matter codes from the label, and redraw the pairing QR whenever you need to re-pair.</p></article>
+        <article class="new" style="--c:var(--sage)"><h3>Rooms, floors and maps</h3><p>Rooms grouped by floor, a floor plan you can drop devices onto, and a map of what connects through what.</p></article>
+        <article class="new" style="--c:var(--honey)"><h3>Warranties and receipts</h3><p>Scan a receipt to fill in the price and date, get a reminder before a warranty ends, and export an insurance list.</p></article>
+        <article class="new" style="--c:var(--tomato)"><h3>Logins in iCloud Keychain</h3><p>Admin pages and passwords for each device, behind Face ID, with an audit for factory-default and reused passwords.</p></article>
+        <article class="new" style="--c:var(--plum)"><h3>Try it with a Sample Home</h3><p>A 39-device demo house shows every feature before you scan your own, and leaves your devices alone.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spotlights with drawn screens -->
+  <section class="band">
+    <div class="wrap">
+      <div class="spot">
+        <div class="copy">
+          <p class="kicker">Scan</p>
+          <h2>Every device, from every place it shows up</h2>
+          <p class="lead">One tap scans Apple Home, your network and your hubs, then merges what it finds.</p>
+          <ul>
+            <li>HomeKit and Matter accessories, with serials, firmware and rooms.</li>
+            <li>Network devices found by Bonjour: speakers, TVs, bridges, printers and Thread border routers.</li>
+            <li>Home Assistant, SmartThings and Hubitat bring in Zigbee, Z-Wave and cloud devices.</li>
+            <li>Your own fields, notes and photos are never overwritten by a scan.</li>
+          </ul>
+        </div>
+        <div class="visual">
+          <div class="bars" role="img" aria-label="Devices found per source: HomeKit 42, Network 31, Home Assistant 58, SmartThings 12, merged into 87 devices">
+            <strong style="font-size:15px">Last scan</strong>
+            <div class="bar-row"><span>HomeKit</span><i style="--c:var(--sky);width:72%"></i><em>42</em></div>
+            <div class="bar-row"><span>Network</span><i style="--c:var(--sage);width:53%"></i><em>31</em></div>
+            <div class="bar-row"><span>Home Assistant</span><i style="--c:var(--plum);width:100%"></i><em>58</em></div>
+            <div class="bar-row"><span>SmartThings</span><i style="--c:var(--honey);width:21%"></i><em>12</em></div>
+          </div>
+          <div class="tiles">
+            <div class="tile"><b>87</b><span>devices after merging</span></div>
+            <div class="tile"><b>3</b><span>new since last scan</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="spot flip">
+        <div class="copy">
+          <p class="kicker">Status</p>
+          <h2>Know what needs you before it stops working</h2>
+          <p class="lead">The Status tab puts the most urgent devices at the top, with the problem spelled out.</p>
+          <ul>
+            <li>Offline, low battery, missing from a source, update available or not seen lately.</li>
+            <li>A battery shopping list grouped by battery type.</li>
+            <li>A change log of every scan: new devices, renames, new IPs, firmware changes.</li>
+            <li>Optional alerts, with background checks of your hubs every few hours.</li>
+          </ul>
+        </div>
+        <div class="visual">
+          <div class="tiles">
+            <div class="tile"><b style="color:var(--tomato)">1</b><span>Offline</span></div>
+            <div class="tile"><b style="color:#b8860b">2</b><span>Low battery</span></div>
+            <div class="tile"><b style="color:var(--sky)">1</b><span>Update available</span></div>
+            <div class="tile"><b style="color:var(--plum)">1</b><span>Who is this?</span></div>
+          </div>
+          <div class="mock">
+            <div class="head"><span>Batteries to buy</span></div>
+            <div class="item"><span class="dot" style="background:var(--honey)"></span><div><strong>CR2032</strong><small>Hall Motion, Kitchen Remote</small></div><span class="badge b-low">×2</span></div>
+            <div class="item"><span class="dot" style="background:var(--sage)"></span><div><strong>AA</strong><small>Front Door Lock</small></div><span class="badge b-low">×4</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="spot">
+        <div class="copy">
+          <p class="kicker">Who is this?</p>
+          <h2>Spot the device you don't recognize</h2>
+          <p class="lead">New and unidentified devices go into a review list with everything HubList knows about them.</p>
+          <ul>
+            <li>A private MAC usually means a phone, tablet or laptop.</li>
+            <li>Host name, Bonjour services, Wi-Fi band and which Deco unit it's on.</li>
+            <li>Swipe to mark it known, flag it, or ignore guests' phones.</li>
+          </ul>
+        </div>
+        <div class="visual">
+          <div class="mock">
+            <div class="head"><span>Who is this?</span><span class="badge b-plum">3 to review</span></div>
+            <div class="item"><span class="dot" style="background:var(--plum)"></span><div><strong>espressif-3fa2</strong><small>Espressif · 2.4 GHz · Kitchen Deco</small></div><span class="badge b-info">New</span></div>
+            <div class="item"><span class="dot" style="background:#c9b8a6"></span><div><strong>Unknown device</strong><small>Private MAC · 5 GHz · Living Room Deco</small></div><span class="badge b-plum">Phone?</span></div>
+            <div class="item"><span class="dot" style="background:var(--tomato)"></span><div><strong>192.168.1.88</strong><small>No name · Ethernet</small></div><span class="badge b-warn">Flagged</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="spot flip">
+        <div class="copy">
+          <p class="kicker">Rooms and topology</p>
+          <h2>See what's where, and what connects through what</h2>
+          <p class="lead">Rooms are grouped by floor, and the topology map shows each hub, bridge and mesh unit with the devices behind it.</p>
+          <ul>
+            <li>Drag a device onto another room to move it.</li>
+            <li>Place devices on a floor plan, from a photo or a blank grid.</li>
+            <li>Links come from HomeKit bridges, Home Assistant and your Deco mesh.</li>
+            <li>Separate locations for a cabin, an office or a parent's house.</li>
+          </ul>
+        </div>
+        <div class="visual">
+          <div class="mock" role="img" aria-label="Topology tree: Deco main unit with a Hue bridge and three lights behind it, an Apple TV hub with a Thread lock, and an offline garage plug">
+            <div class="head"><span>Topology</span></div>
+            <div class="tree">
+              <div><i style="--c:var(--sky)"></i><b>Deco · Living Room</b><small>Router</small></div>
+              <div class="l1"><i style="--c:var(--honey)"></i>Hue Bridge<small>Ethernet</small></div>
+              <div class="l2"><i style="--c:var(--honey)"></i>Sofa Lamp<small>Zigbee</small></div>
+              <div class="l2"><i style="--c:var(--honey)"></i>Kitchen Pendants<small>Zigbee</small></div>
+              <div class="l1"><i style="--c:var(--plum)"></i>Apple TV<small>Home hub</small></div>
+              <div class="l2"><i style="--c:var(--sage)"></i>Front Door Lock<small>Thread</small></div>
+              <div class="l1 off"><i style="--c:var(--tomato)"></i>Garage Plug<small>Offline</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="spot">
+        <div class="copy">
+          <p class="kicker">Codes and logins</p>
+          <h2>The setup code you'll need in three years</h2>
+          <p class="lead">HomeKit never gives a setup code back after pairing. Scan the label once and HubList keeps it.</p>
+          <ul>
+            <li>HomeKit and Matter codes are hidden until you tap, and redraw as a pairing QR.</li>
+            <li>Codes sync with iCloud end-to-end encrypted.</li>
+            <li>Device logins live in iCloud Keychain, behind Face ID.</li>
+            <li>Show a code on your Apple Watch to pair without the label.</li>
+          </ul>
+        </div>
+        <div class="visual">
+          <div class="mock">
+            <div class="head"><span>Front Door Lock</span><span class="badge b-ok">Online</span></div>
+            <div class="row-kv"><span>Matter code</span><b class="code">••••-•••-••••</b></div>
+            <div class="row-kv"><span>HomeKit code</span><b class="code">•••-••-•••</b></div>
+            <div class="row-kv"><span>Admin login</span><b>Face ID to show</b></div>
+            <div class="row-kv"><span>Serial</span><b>AL-20419-7731</b></div>
+            <div class="row-kv"><span>Firmware</span><b>3.4.1</b></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="spot flip">
+        <div class="copy">
+          <p class="kicker">Warranty and value</p>
+          <h2>Receipts, warranties and what it's all worth</h2>
+          <p class="lead">Add purchase details by scanning a receipt. The text is read on your iPhone.</p>
+          <ul>
+            <li>Reminders 30 days before a warranty ends, and on the day.</li>
+            <li>Value by room and by location, and an insurance inventory to export.</li>
+            <li>Attach manuals and wiring diagrams, with support links for each brand.</li>
+          </ul>
+        </div>
+        <div class="visual">
+          <div class="bars" role="img" aria-label="Value by room: Living Room $1,840, Kitchen $960, Office $720, Garage $310">
+            <strong style="font-size:15px">Value by room</strong>
+            <div class="bar-row"><span>Living Room</span><i style="--c:var(--sky);width:100%"></i><em>$1,840</em></div>
+            <div class="bar-row"><span>Kitchen</span><i style="--c:var(--sage);width:52%"></i><em>$960</em></div>
+            <div class="bar-row"><span>Office</span><i style="--c:var(--plum);width:39%"></i><em>$720</em></div>
+            <div class="bar-row"><span>Garage</span><i style="--c:var(--honey);width:17%"></i><em>$310</em></div>
+          </div>
+          <div class="tiles">
+            <div class="tile"><b>2</b><span>warranties end in 90 days</span></div>
+            <div class="tile"><b>14</b><span>devices without a receipt</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="band alt" id="screens">
+    <div class="wrap">
+      <h2>A closer look</h2>
+      <p class="lead" style="margin-top:12px">Sketches of the main screens, filled with a sample home. Real screenshots arrive with the beta.</p>
+      <div class="gallery-wrap">
+        <div class="gallery" id="gallery" tabindex="0" aria-label="HubList screens">
+          <figure>
+            <div class="phone" role="img" aria-label="Inventory list grouped by room">
+              <div class="screen">
+                <div class="island"></div>
+                <div class="bar"><b>Inventory</b></div>
+                <div class="seg"><span class="on">Room</span><span>Type</span><span>Brand</span></div>
+                <p class="sub">LIVING ROOM</p>
+                <div class="list">
+                  <div class="item"><span class="dot" style="background:var(--honey)"></span><div><strong>Sofa Lamp</strong><small>Hue · Zigbee</small></div></div>
+                  <div class="item"><span class="dot" style="background:var(--plum)"></span><div><strong>Apple TV</strong><small>Apple · Home hub</small></div></div>
+                  <div class="item"><span class="dot" style="background:var(--sky)"></span><div><strong>Sonos One</strong><small>Sonos · Wi-Fi</small></div></div>
+                </div>
+                <p class="sub">KITCHEN</p>
+                <div class="list">
+                  <div class="item"><span class="dot" style="background:var(--sage)"></span><div><strong>Coffee Plug</strong><small>Eve · Matter</small></div></div>
+                  <div class="item"><span class="dot" style="background:var(--honey)"></span><div><strong>Pendants</strong><small>Hue · Zigbee</small></div></div>
+                </div>
+              </div>
+            </div>
+            <figcaption>Inventory<span>Grouped your way</span></figcaption>
+          </figure>
+          <figure>
+            <div class="phone" role="img" aria-label="Status tab with health score and issues">
+              <div class="screen">
+                <div class="island"></div>
+                <div class="bar"><b>Status</b></div>
+                <div class="score"><span class="ring" style="--p:92%">92</span><div><strong>Healthy</strong><small>87 devices</small></div></div>
+                <p class="sub">NEEDS ATTENTION</p>
+                <div class="list">
+                  <div class="item"><span class="dot" style="background:var(--tomato)"></span><div><strong>Garage Plug</strong></div><span class="badge b-warn">Offline</span></div>
+                  <div class="item"><span class="dot" style="background:var(--honey)"></span><div><strong>Door Lock</strong></div><span class="badge b-low">12%</span></div>
+                </div>
+                <p class="sub">RECENT CHANGES</p>
+                <div class="list">
+                  <div class="item"><div><strong>Hall Motion</strong><small>Firmware 1.2 → 1.3</small></div></div>
+                </div>
+              </div>
+            </div>
+            <figcaption>Status<span>Health at a glance</span></figcaption>
+          </figure>
+          <figure>
+            <div class="phone" role="img" aria-label="Rooms tab with room cards grouped by floor">
+              <div class="screen">
+                <div class="island"></div>
+                <div class="bar"><b>Rooms</b></div>
+                <p class="sub">GROUND FLOOR</p>
+                <div class="list">
+                  <div class="item"><div><strong>Living Room</strong><small>9 devices</small></div><span class="badge b-ok">All online</span></div>
+                  <div class="item"><div><strong>Kitchen</strong><small>7 devices</small></div><span class="badge b-ok">All online</span></div>
+                  <div class="item"><div><strong>Garage</strong><small>4 devices</small></div><span class="badge b-warn">1 offline</span></div>
+                </div>
+                <p class="sub">UPSTAIRS</p>
+                <div class="list">
+                  <div class="item"><div><strong>Office</strong><small>6 devices</small></div><span class="badge b-ok">All online</span></div>
+                  <div class="item"><div><strong>Bedroom</strong><small>5 devices</small></div><span class="badge b-ok">All online</span></div>
+                </div>
+              </div>
+            </div>
+            <figcaption>Rooms<span>By floor, drag to move</span></figcaption>
+          </figure>
+          <figure>
+            <div class="phone" role="img" aria-label="Device page with identity, network and setup codes">
+              <div class="screen">
+                <div class="island"></div>
+                <div class="bar"><b>Coffee Plug</b></div>
+                <p class="sub">IDENTITY</p>
+                <div class="list">
+                  <div class="item"><div><strong>Eve Energy</strong><small>Eve Systems · Matter</small></div></div>
+                  <div class="item"><div><strong>Kitchen</strong><small>Counter, left of sink</small></div></div>
+                </div>
+                <p class="sub">NETWORK</p>
+                <div class="list">
+                  <div class="item"><div><strong>Thread</strong><small>via Apple TV · Signal good</small></div></div>
+                </div>
+                <p class="sub">SETUP CODE</p>
+                <div class="list">
+                  <div class="item"><div><strong class="code">••••-•••-••••</strong><small>Tap to show · QR</small></div></div>
+                </div>
+              </div>
+            </div>
+            <figcaption>Device page<span>Every detail in one place</span></figcaption>
+          </figure>
+          <figure>
+            <div class="phone" role="img" aria-label="Who is this review list">
+              <div class="screen">
+                <div class="island"></div>
+                <div class="bar"><b>Who is this?</b></div>
+                <div class="list">
+                  <div class="item"><span class="dot" style="background:var(--plum)"></span><div><strong>espressif-3fa2</strong><small>Espressif · 2.4 GHz</small></div></div>
+                  <div class="item"><span class="dot" style="background:#c9b8a6"></span><div><strong>Unknown</strong><small>Private MAC · 5 GHz</small></div></div>
+                  <div class="item"><span class="dot" style="background:var(--tomato)"></span><div><strong>192.168.1.88</strong><small>Ethernet</small></div></div>
+                </div>
+                <p class="sub">SWIPE RIGHT TO MARK KNOWN</p>
+              </div>
+            </div>
+            <figcaption>Who is this?<span>Review unknown devices</span></figcaption>
+          </figure>
+        </div>
+        <div class="gallery-nav">
+          <button type="button" id="prev" aria-label="Previous screens">‹</button>
+          <button type="button" id="next" aria-label="Next screens">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Everything -->
+  <section class="band" id="features">
+    <div class="wrap">
+      <h2>Everything HubList does</h2>
+      <div class="features">
+        <article class="feat">
+          <span class="ico" style="--c:var(--sky)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 7V5h3M17 5h3v2M20 17v2h-3M7 19H4v-2M8 9v6M11 9v6M14 9v6M17 9v6"/></svg></span>
+          <h3>Find every device</h3>
+          <ul>
+            <li>Apple Home and Matter accessories, every home you have</li>
+            <li>Network discovery for over 30 kinds of devices</li>
+            <li>Home Assistant, SmartThings and Hubitat, plus Deco mesh clients</li>
+            <li>Scan setup-code QRs, numeric codes and serial barcodes</li>
+          </ul>
+        </article>
+        <article class="feat">
+          <span class="ico" style="--c:var(--honey)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span>
+          <h3>One clean record</h3>
+          <ul>
+            <li>Make, model, serial, firmware, IP, MAC and protocols</li>
+            <li>Automatic merging across sources, plus a duplicate finder</li>
+            <li>Custom fields, tagged photos and attached manuals</li>
+            <li>Retire old devices and keep their history</li>
+          </ul>
+        </article>
+        <article class="feat">
+          <span class="ico" style="--c:var(--sage)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span>
+          <h3>Health and alerts</h3>
+          <ul>
+            <li>A health score and a Needs Attention list</li>
+            <li>Battery levels and a battery shopping list</li>
+            <li>Firmware updates and units that missed one</li>
+            <li>A change log and optional notifications</li>
+          </ul>
+        </article>
+        <article class="feat">
+          <span class="ico" style="--c:var(--plum)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="M12 7v9M12 11l-6 5M12 11l6 5"/></svg></span>
+          <h3>Network and topology</h3>
+          <ul>
+            <li>A tree and map of hubs, bridges and what's behind them</li>
+            <li>Networks, VLANs, reserved IPs and an IP plan export</li>
+            <li>Duplicate IPs and devices on the wrong network</li>
+            <li>Wi-Fi, Zigbee and Thread signal strength</li>
+          </ul>
+        </article>
+        <article class="feat">
+          <span class="ico" style="--c:var(--tomato)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4l8 7v9H4z"/><path d="M9 20v-6h6v6"/></svg></span>
+          <h3>Rooms and places</h3>
+          <ul>
+            <li>Rooms by floor, with drag to move</li>
+            <li>Floor plans with your devices placed on them</li>
+            <li>Separate locations that never mix devices</li>
+            <li>Share a copy of a location with family</li>
+          </ul>
+        </article>
+        <article class="feat">
+          <span class="ico" style="--c:var(--sky)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg></span>
+          <h3>Codes and passwords</h3>
+          <ul>
+            <li>HomeKit and Matter codes, masked, with a pairing QR</li>
+            <li>Device logins in iCloud Keychain, behind Face ID</li>
+            <li>An audit for default, old, weak and reused passwords</li>
+            <li>A re-pair kit PDF for when you need to start over</li>
+          </ul>
+        </article>
+        <article class="feat">
+          <span class="ico" style="--c:var(--honey)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M13 2 5 13h6l-1 9 8-12h-6z"/></svg></span>
+          <h3>Quick actions everywhere</h3>
+          <ul>
+            <li>Siri: "What's offline in HubList?"</li>
+            <li>Home Screen and Lock Screen widgets, and Control Center buttons</li>
+            <li>Printable QR labels that open the device</li>
+            <li>Apple Watch: status, favorites and setup codes</li>
+          </ul>
+        </article>
+        <article class="feat">
+          <span class="ico" style="--c:var(--sage)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 17v3h16v-3"/></svg></span>
+          <h3>Your data, your way</h3>
+          <ul>
+            <li>Syncs across iPhone and iPad through your own iCloud</li>
+            <li>Daily backups to iCloud Drive, and restore any time</li>
+            <li>CSV and JSON export, plus insurance and home-guide PDFs</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Details + privacy -->
+  <section class="band alt">
+    <div class="wrap split">
+      <div class="copy">
+        <h2>Private by design</h2>
+        <p class="lead">Your inventory stays on your devices and in your own iCloud account. HubList talks to your hubs directly, keeps passwords in iCloud Keychain and reads receipts on your iPhone. No account to create, no ads, no tracking.</p>
+        <p><a href="hublist/privacy/" style="font-weight:700">Read the privacy policy →</a></p>
+      </div>
+      <dl class="facts" style="margin-top:0">
+        <div><dt>Works on</dt><dd>iPhone, iPad and Apple Watch</dd></div>
+        <div><dt>Requires</dt><dd>iOS 17 or later</dd></div>
+        <div><dt>Availability</dt><dd>Beta soon, then the App Store</dd></div>
+        <div><dt>Price</dt><dd>Free during the beta</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band contact">
+    <div class="wrap box">
+      <div style="display:grid;gap:14px">
+        <h2>Try HubList</h2>
+        <p class="lead">HubList is getting ready for its TestFlight beta. Email to get an invite, report a bug or ask a question.</p>
+        <a class="mail" href="mailto:ccramond@gmail.com?subject=HubList">ccramond@gmail.com</a>
+      </div>
+      <div class="row">
+        <a class="btn primary" href="mailto:ccramond@gmail.com?subject=HubList%20beta">Request beta access</a>
+        <a class="btn ghost" href="index.html">More from CCRAMOND</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> CCRAMOND</span>
+    <span><a href="index.html">Home</a> · <a href="hublist/privacy/">Privacy</a> · <a href="mailto:ccramond@gmail.com">ccramond@gmail.com</a></span>
+  </div>
+</footer>
+
+<script>
+{
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const g = document.getElementById('gallery');
+  const step = () => (g.querySelector('figure')?.offsetWidth || 230) + 22;
+  document.getElementById('prev').addEventListener('click', () => g.scrollBy({ left: -step() * 2, behavior: 'smooth' }));
+  document.getElementById('next').addEventListener('click', () => g.scrollBy({ left: step() * 2, behavior: 'smooth' }));
+  g.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') { e.preventDefault(); g.scrollBy({ left: step(), behavior: 'smooth' }); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); g.scrollBy({ left: -step(), behavior: 'smooth' }); }
+  });
+}
+</script>
+</body>
+</html>

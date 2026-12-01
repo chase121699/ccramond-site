@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HubList Privacy Policy | CCRAMOND</title>
+<meta name="description" content="How HubList handles your data: nothing is collected by the developer. Your device inventory stays on your devices and in your own iCloud account.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../hublist.css">
+<link rel="canonical" href="https://ccramond.com/hublist/privacy/">
+<link rel="icon" type="image/svg+xml" href="../../images/hublist-icon.svg">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="../../index.html"><i aria-hidden="true"></i>CCRAMOND</a>
+    <nav aria-label="Main">
+      <a href="../../index.html">Home</a>
+      <a href="../../pantrypal.html">PantryPal</a>
+      <a href="../../hublist.html">HubList</a>
+      <a href="../../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="band">
+  <div class="wrap prose">
+    <div class="title-row">
+      <img class="appicon" src="../../images/hublist-icon.svg" width="72" height="72" alt="HubList app icon">
+      <h1 style="font-size:clamp(32px,4.6vw,48px)">HubList Privacy Policy</h1>
+    </div>
+    <p><strong>Effective December 1, 2026.</strong> HubList helps you keep an inventory of the smart devices in your home. It's built so your information stays yours.</p>
+
+    <h2>What we collect</h2>
+    <p><strong>Nothing.</strong> HubList has no accounts, ads, analytics or tracking. The developer, CCRAMOND, runs no server that stores your data and cannot see your devices, codes, logins or anything else you keep in the app.</p>
+
+    <h2>Where your data is stored</h2>
+    <p>Your devices, rooms, locations, photos, documents, custom fields, history and settings are saved on your device and, if you use iCloud, in your private iCloud account. Setup codes are stored with iCloud's end-to-end encryption. Apple stores that data; we cannot see it. You can turn iCloud sync off in the app's settings.</p>
+    <p>Automatic backups are saved to your own iCloud Drive, in a HubList folder.</p>
+
+    <h2>Passwords and hub connections</h2>
+    <p>Device passwords are kept in your iCloud Keychain, which syncs them end-to-end encrypted. Showing, copying or editing a password needs Face ID. Access tokens and addresses for Home Assistant, SmartThings and Hubitat are kept in the Keychain on your device.</p>
+
+    <h2>Apple Home, your network and your hubs</h2>
+    <p>With your permission, HubList reads the accessories in Apple Home and looks for devices that announce themselves on your local network. It then reads device details from the hubs you connect:</p>
+    <ul>
+      <li><strong>Home Assistant and Hubitat:</strong> HubList connects directly to the address you enter, on your network or through your own remote access.</li>
+      <li><strong>SmartThings:</strong> HubList uses the token you provide to read your devices from Samsung's SmartThings service.</li>
+    </ul>
+    <p>Device details come into the app; nothing from your inventory is sent to these services. When alerts are on, iOS lets HubList check your hubs in the background every few hours.</p>
+
+    <h2>Camera, photos and documents</h2>
+    <p>The camera is used to scan setup codes, serial-number barcodes and receipts. Receipts are read on your iPhone with Apple's on-device text recognition. Photos and files you add stay with the device record. None of this is uploaded by HubList.</p>
+
+    <h2>Location</h2>
+    <p>HubList only asks for location access if you turn on detecting your home by Wi-Fi name, because iOS requires it to read the Wi-Fi network name. Your location itself is not stored or used.</p>
+
+    <h2>Online lookups</h2>
+    <p>A few optional features reach outside services so they can work:</p>
+    <ul>
+      <li><strong>Manufacturer lookup:</strong> if you turn it on, the first half of a device's MAC address (the part that identifies the maker) is sent to macvendors.com. Private (randomized) addresses are never sent, and results are saved on your device.</li>
+      <li><strong>Support links:</strong> when you open a manufacturer's support page, a manual search or a firmware search, your browser opens it.</li>
+    </ul>
+    <p>These services have their own privacy policies.</p>
+
+    <h2>Notifications, Siri, widgets and Apple Watch</h2>
+    <p>Alerts and warranty reminders are created on your device. Siri, widgets, Control Center buttons and the Apple Watch app work with the data already on your devices. Passwords are never sent to the watch or widgets, and you can keep setup codes off them in settings.</p>
+
+    <h2>Sharing, exports and reports</h2>
+    <p>Spreadsheets, PDF reports, backup files and shared copies of a location are saved wherever you choose, or sent to whoever you share them with. Shared copies never include passwords. HubList doesn't keep a copy anywhere else.</p>
+
+    <h2>Purchases</h2>
+    <p>If HubList offers in-app purchases, they are handled by Apple through the App Store. We do not receive your payment details.</p>
+
+    <h2>Deleting your data</h2>
+    <p>Delete devices or a whole location in the app, or delete the app. To remove iCloud data, go to Settings › [your name] › iCloud on your iPhone. Saved passwords can be removed in the app or in the Passwords app.</p>
+
+    <h2>Children</h2>
+    <p>HubList is not directed at children under 13 and does not knowingly collect information from anyone.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about privacy? Email <a href="mailto:ccramond@gmail.com?subject=HubList%20privacy">ccramond@gmail.com</a>.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> CCRAMOND</span>
+    <span><a href="../../index.html">Home</a> · <a href="../../hublist.html">HubList</a> · <a href="mailto:ccramond@gmail.com">ccramond@gmail.com</a></span>
+  </div>
+</footer>
+
+<script>
+{ document.getElementById('yr').textContent = new Date().getFullYear(); }
+</script>
+</body>
+</html>
